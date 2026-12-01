@@ -1,0 +1,20 @@
+{
+  "name": "adi@yt",
+  "short_name": "adi@yt",
+  "description": "YouTube and your music library, on your own server.",
+  "id": "/adi/",
+  "start_url": "/adi/#/feed",
+  "scope": "/adi/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#08090B",
+  "theme_color": "#08090B",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Music", "url": "/adi/#/music", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] },
+    { "name": "Shorts", "url": "/adi/#/shorts", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] }
+  ]
+}

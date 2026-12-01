@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<meta name="theme-color" content="#08090B">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://i.ytimg.com"><link rel="preconnect" href="https://yt3.ggpht.com">
+<link rel="preload" href="fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<title>adi@yt</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2311131a'/%3E%3Ctext x='6' y='22' font-family='monospace' font-size='16' fill='%2330d158'%3E%3E_%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="app.css?v=77">
+</head>
+<body>
+<div id="amb-a" class="amb" aria-hidden="true"></div>
+<div id="amb-b" class="amb" aria-hidden="true"></div>
+
+<div class="shell" id="shell">
+  <nav class="side" aria-label="Sections">
+    <div class="side-head">
+      <a class="brand" href="#/feed"><span class="bfull">adi@yt<span class="dim">:~$</span></span><span class="bmini">&gt;_</span></a>
+      <button type="button" class="icon-btn" id="side-toggle" aria-label="Collapse sidebar (b)" title="Collapse sidebar (b)">
+        <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M9 4v16"/></svg>
+      </button>
+    </div>
+    <div class="nav-video">
+    
+    <a class="dir" data-route="feed" href="#/feed" title="feed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Home</span></a>
+    <a class="dir" data-route="shorts" href="#/shorts" title="shorts" id="nav-shorts"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="7" y="2" width="10" height="20" rx="3"/><path d="M11 9v6l4-3z" fill="currentColor"/></svg><span>Shorts</span></a>
+    <a class="dir" data-route="history" href="#/history" title="history"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5M12 7v5l3 2"/></svg><span>History</span></a>
+        <div id="side-dyn" class="side-dyn"></div>
+</div>
+    <div class="nav-music">
+    
+    <a class="dir" data-route="music" href="#/music" title="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Home</span></a>
+    <a class="dir" data-route="mexplore" href="#/mexplore" title="explore"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z" fill="currentColor"/></svg><span>Explore</span></a>
+    <a class="dir" data-route="browse" href="#/browse" title="browse"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>Browse</span></a>
+    <a class="dir" data-route="radio" href="#/radio" title="radio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h16v11H4zM8 9l9-5M8 15h.01M13 14h4M13 17h4"/></svg><span>Radio</span></a>
+    <div id="side-lib" class="side-lib"></div>
+    <a class="dir" data-route="import" href="#/import" title="import a playlist"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg><span>Import</span></a>
+    <a class="dir" data-route="stats" href="#/stats" title="stats"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Stats</span></a>
+    </div>
+    <div class="side-foot">
+      <a class="dir" data-route="around" href="#/around" title="around the house"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="3"/><path d="M7.5 7.5a6.4 6.4 0 0 0 0 9M16.5 7.5a6.4 6.4 0 0 1 0 9M4.5 4.5a10.6 10.6 0 0 0 0 15M19.5 4.5a10.6 10.6 0 0 1 0 15"/></svg><span>around</span></a>
+      <a class="dir" data-route="settings" href="#/settings" title="settings"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg><span>Settings</span></a>
+      <a class="dir prof" data-route="profile" href="#/profile" title="profile"><b class="pf-emo" id="side-emo">🧑‍💻</b><span id="who">not logged in</span></a></div>
+  </nav>
+
+  <main class="main">
+    <header class="top">
+      <button type="button" class="icon-btn m-back" id="m-back" aria-label="Back" hidden><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <a class="m-brand mono" href="#/feed" aria-label="adi@yt home">&gt;_</a>
+      <div class="mode-seg" role="group" aria-label="Mode"><button type="button" data-mode="video" title="Video (shift+m)">▶ Video</button><button type="button" data-mode="music" title="Music (shift+m)">♫ Music</button></div>
+      <form id="search-form" class="search" role="search" autocomplete="off">
+        <div class="field">
+          <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          <input id="q" name="q" type="text" aria-label="Search" placeholder="grep videos, channels, music…   /">
+        </div>
+        <ul id="suggest" class="suggest" hidden></ul>
+      </form>
+      <div class="top-actions">
+        <a class="icon-btn m-only top-ic" href="#/mlib?tab=loved" title="Liked songs" aria-label="Liked songs"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 20.5s-7.5-4.6-9.2-9.4C1.6 7.6 3.9 4.5 7.2 4.5c2 0 3.6 1.1 4.8 2.8 1.2-1.7 2.8-2.8 4.8-2.8 3.3 0 5.6 3.1 4.4 6.6-1.7 4.8-9.2 9.4-9.2 9.4z"/></svg></a><a class="icon-btn m-only top-ic" href="#/mlib?tab=saves" title="Saved for later" aria-label="Saved for later"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"/></svg></a><button type="button" class="pill" id="queue-btn" title="Queue (q)">
+          <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h12M4 12h12M4 18h8"/><path d="M17 15v6l4-3z" fill="currentColor"/></svg>
+          Queue <span class="count mono" id="queue-count">0</span>
+        </button>
+        <button type="button" class="pill" id="to-tv" title="Play on another device (JellsTrip Connect)">
+          <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+          <span>Connect</span>
+        </button>
+        <button type="button" class="pill round" id="surprise" data-x="1" title="Surprise me (shift+s)" aria-label="Surprise me"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M13 2L4.5 13.5H11L10 22l9-12h-6.2z"/></svg></button>
+        <div class="acct">
+          <button type="button" class="pill round mono" id="account" aria-haspopup="menu" aria-expanded="false" aria-label="Account">·</button>
+          <div class="acct-menu" id="acct-menu" role="menu" hidden></div>
+        </div>
+      </div>
+    </header>
+    <div id="view" class="view" tabindex="-1"></div>
+    <div id="npfull" class="npfull" hidden>
+      <button type="button" class="icon-btn npf-close" id="npf-close" aria-label="Close Now Playing (esc)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="npf-stage"><div class="npf-bg live" id="npf-bg" aria-hidden="true"><img alt=""><img alt=""><img alt=""></div><div class="npf-slot" id="npf-slot"></div><div class="npf-actions" id="npf-actions" role="toolbar" aria-label="Song actions"></div></div>
+      <aside class="npf-side"><div class="npf-from mono small" id="npf-from"></div><div class="queue-list" id="npf-queue"></div></aside>
+    </div>
+    <footer id="npbar" class="npbar" hidden>
+      <div class="npb-l"><img id="npb-art" alt=""><div class="npb-meta npb-cur"><div class="npb-t" id="npb-t"></div><div class="npb-a" id="npb-a"></div></div><div class="npb-up" id="npb-up" title="Up next — click to skip"></div><button type="button" class="npb-btn" id="npb-love" aria-label="Add to Liked songs (shift+L)"></button><button type="button" class="npb-btn" data-np="save" aria-label="Add to playlist" title="Add to playlist"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"/><path d="M12 7v6M9 10h6"/></svg></button></div>
+      <div class="npb-c">
+        <div class="npb-ctl"><button type="button" class="npb-btn" data-np="shuffle" aria-label="Shuffle queue" title="Shuffle queue"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4h4v4M4 20l16-16M20 16v4h-4M15 15l5 5M4 4l5 5"/></svg></button><button type="button" class="npb-btn" data-np="prev" aria-label="Previous (shift+←)"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M18 5.5v13l-9-6.5z"/><rect x="5.5" y="5" width="2.5" height="14" rx="1"/></svg></button><button type="button" class="npb-btn big" data-np="play" aria-label="Play or pause (space)"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg></button><button type="button" class="npb-btn" data-np="next" aria-label="Next (shift+→)"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M6 5.5v13l9-6.5z"/><rect x="16" y="5" width="2.5" height="14" rx="1"/></svg></button><button type="button" class="npb-btn" data-np="repeat" aria-label="Repeat song" title="Repeat song"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 2l4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14M7 22l-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/></svg></button></div>
+        <div class="npb-seek"><span class="mono" id="npb-cur">0:00</span><div class="npb-track" id="npb-track"><i id="npb-fill"></i></div><span class="mono" id="npb-dur">0:00</span></div>
+      </div>
+      <div class="npb-r"><div class="npb-next" id="npb-next"></div>
+        <button type="button" class="npb-btn" data-np="lyrics" aria-label="Lyrics (y)" title="Lyrics"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 5h11a3 3 0 0 1 3 3v5a3 3 0 0 1-3 3H9l-4 3v-3.2A3 3 0 0 1 4 13z"/><path d="M8 9.5h6M8 12.5h4"/></svg></button>
+        <button type="button" class="npb-btn" data-np="queue" aria-label="Queue (q)" title="Queue"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 6h12M4 11h12M4 16h7"/><path d="M16 14v7l5-3.5z" fill="currentColor" stroke="none"/></svg></button>
+        <button type="button" class="npb-btn" data-np="mini" aria-label="Floating mini player" title="Floating mini player (Chrome/Edge)"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2.5"/><rect x="12" y="11" width="7" height="6" rx="1.2" fill="currentColor" stroke="none"/></svg></button>
+        <input type="range" id="npb-vol" min="0" max="1" step="0.02" aria-label="Volume">
+        <button type="button" class="npb-btn" data-np="more" aria-label="More: like, playlist, radio, album" title="More"><svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor"><circle cx="5" cy="12" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="19" cy="12" r="1.8"/></svg></button>
+        <button type="button" class="npb-btn" data-np="full" aria-label="Now Playing (f)" title="Now Playing (f)"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button></div>
+    </footer>
+    <div id="np-host" hidden></div>
+  </main>
+  <aside id="npdock" class="npdock" aria-label="Now playing"></aside>
+</div>
+
+<div id="player-dock" class="player-dock" hidden></div>
+
+<nav class="tabbar" id="tabbar" aria-label="Sections">
+  <a class="tab" href="#/feed" data-tabs="feed,watch,channel,search,explore"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Home</span></a>
+  <a class="tab" href="#/shorts" data-tabs="shorts" id="tab-shorts"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="7" y="2" width="10" height="20" rx="3"/><path d="M11 9v6l4-3z" fill="currentColor"/></svg><span>Shorts</span></a>
+  <a class="tab" href="#/music" data-tabs="music,album,artist,ndpl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="7" cy="17" r="3"/><circle cx="18" cy="15" r="3"/><path d="M10 17V5l11-2v12"/></svg><span>Music</span></a>
+  <a class="tab" href="#/subscriptions" data-tabs="subscriptions"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M7 3h10M5 5h14"/><path d="M10 11v5l4-2.5z" fill="currentColor"/></svg><span>Subs</span></a>
+  <a class="tab" href="#/library" data-tabs="library,history,playlists,playlist,settings,profile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 4v16M9 4v16M14 4l6 15"/></svg><span>Library</span></a>
+</nav>
+
+<div id="sheet" class="sheet" hidden><div class="sheet-card" role="dialog" aria-modal="true"></div></div>
+
+<aside id="queue" class="drawer" aria-label="Queue" hidden>
+  <div class="drawer-head"><div class="prompt mono">adi@yt:~$ <span>cat ~/queue</span></div>
+    <button type="button" class="icon-btn" id="queue-close" aria-label="Close queue">✕</button></div>
+  <div id="queue-list" class="queue-list"></div>
+</aside>
+
+<div id="pl-pop" class="pop" role="dialog" aria-label="Save to playlist" hidden></div>
+
+<dialog id="help" class="help">
+  <div class="prompt mono">adi@yt:~$ <span>man adi@yt</span></div>
+  <h2>Keyboard shortcuts</h2>
+  <div class="help-grid mono">
+    <div><h3>Playback</h3>
+      <p><kbd>k</kbd> <kbd>space</kbd> play / pause</p><p><kbd>j</kbd> <kbd>l</kbd> −10s / +10s</p>
+      <p><kbd>←</kbd> <kbd>→</kbd> −5s / +5s</p><p><kbd>shift</kbd>+<kbd>←</kbd> <kbd>→</kbd> previous / next chapter</p>
+      <p><kbd>↑</kbd> <kbd>↓</kbd> volume</p><p><kbd>m</kbd> mute</p><p><kbd>0</kbd>–<kbd>9</kbd> jump to 0–90%</p>
+      <p><kbd>&lt;</kbd> <kbd>&gt;</kbd> speed</p><p><kbd>,</kbd> <kbd>.</kbd> frame step (paused)</p>
+      <p><kbd>c</kbd> captions</p><p><kbd>a</kbd> audio only</p><p><kbd>y</kbd> lyrics</p><p><kbd>r</kbd> loop</p></div>
+    <div><h3>View &amp; queue</h3>
+      <p><kbd>f</kbd> fullscreen</p><p><kbd>t</kbd> theatre · <kbd>z</kbd> sticky video</p><p><kbd>i</kbd> mini player</p><p><kbd>x</kbd> stop &amp; close the player</p><p><kbd>p</kbd> picture-in-picture</p>
+      <p><kbd>b</kbd> collapse sidebar</p><p><kbd>=</kbd> <kbd>-</kbd> tile size</p>
+      <p><kbd>n</kbd> next</p><p><kbd>shift</kbd>+<kbd>p</kbd> previous</p><p><kbd>q</kbd> queue</p><p><kbd>shift</kbd>+<kbd>q</kbd> add to queue</p><p><kbd>s</kbd> save to playlist</p><p><kbd>w</kbd> watch later</p><p><kbd>v</kbd> library ⇄ music video</p><p><kbd>shift</kbd>+<kbd>s</kbd> surprise me</p></div>
+    <div><h3>Go to</h3>
+      <p><kbd>/</kbd> search</p><p><kbd>g</kbd> <kbd>h</kbd> feed</p><p><kbd>g</kbd> <kbd>e</kbd> explore</p>
+      <p><kbd>g</kbd> <kbd>s</kbd> subscriptions</p><p><kbd>g</kbd> <kbd>r</kbd> shorts</p><p><kbd>g</kbd> <kbd>y</kbd> history</p>
+      <p><kbd>g</kbd> <kbd>p</kbd> playlists</p><p><kbd>g</kbd> <kbd>,</kbd> settings</p><p><kbd>g</kbd> <kbd>c</kbd> this video's channel</p><p><kbd>?</kbd> this help · <kbd>esc</kbd> close</p>
+      <h3 style="margin-top:14px">Music mode</h3><p><kbd>space</kbd> play / pause · <kbd>shift</kbd>+<kbd>←</kbd> <kbd>→</kbd> prev / next song</p><p><kbd>f</kbd> Now Playing · <kbd>y</kbd> lyrics · <kbd>v</kbd> song ⇄ video</p><p><kbd>shift</kbd>+<kbd>L</kbd> like · <kbd>shift</kbd>+<kbd>R</kbd> radio · <kbd>s</kbd> add to playlist</p><p><kbd>g</kbd> <kbd>a</kbd> album · <kbd>g</kbd> <kbd>t</kbd> artist · <kbd>g</kbd> <kbd>l</kbd> liked · <kbd>g</kbd> <kbd>i</kbd> import</p><p><kbd>[</kbd> <kbd>]</kbd> lyrics earlier / later · <kbd>shift</kbd>+click a line = sync to it</p><p><kbd>shift</kbd>+<kbd>M</kbd> switch Video / Music</p>
+      <h3 style="margin-top:14px">Shorts</h3><p><kbd>↑</kbd> <kbd>↓</kbd> previous / next</p></div>
+  </div>
+  <form method="dialog"><button class="pill sm" value="close">Close</button></form>
+</dialog>
+
+<div id="toast" class="toast mono" role="status" aria-live="polite"></div>
+
+<script src="vendor/shaka-ui.js"></script>
+<script src="chunk.js?v=1"></script>
+<script src="player.js?v=58"></script>
+<script src="app.js?v=84"></script>
+<script>if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});</script>
+<script src="ptr.js?v=1"></script>
+</body>
+</html>

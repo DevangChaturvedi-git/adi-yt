@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OpenSearchDescription xmlns="http://a9.com/-/spec/opensearch/1.1/"><ShortName>adi@search</ShortName><Description>Private search</Description><InputEncoding>UTF-8</InputEncoding>
+<Url type="text/html" method="get" template="https://search.adi.arpa/?q={searchTerms}"/>
+<Url type="application/x-suggestions+json" method="get" template="https://search.adi.arpa/autocompleter?q={searchTerms}"/></OpenSearchDescription>

@@ -1,0 +1,67 @@
+/* adi@jelly: ElegantFin (self-hosted) dressed in adi@yt's look. Nothing here loads from outside your server. */
+@import url("/adi-theme/jf/elegantfin.local.css?v=1");
+@font-face{font-family:'Geist';src:url(/adi-theme/fonts/Geist-Variable.woff2) format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:'Geist Mono';src:url(/adi-theme/fonts/GeistMono-Variable.woff2) format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:'Doto';src:url(/adi-theme/fonts/Doto-800.woff2) format('woff2');font-weight:800;font-display:swap}
+:root{
+  --adi-accent:#30D158;--adi-text:#ECEFF4;--adi-sub:#9AA3B2;--adi-hair:rgba(255,255,255,.06);--adi-surf:rgba(255,255,255,.045);
+  --adi-raise:8px 8px 20px rgba(0,0,0,.45),-4px -4px 12px rgba(255,255,255,.025),inset 0 1px 0 rgba(255,255,255,.06);
+  font-family:Geist,-apple-system,"SF Pro Text",Inter,system-ui,sans-serif!important;font-weight:420;
+  --darkerGradientPoint:#000;--darkerGradientPointAlpha:rgba(0,0,0,.88);--lighterGradientPoint:#0b0b0d;--lighterGradientPointAlpha:rgba(11,11,13,.85);--gradientPointAlpha:rgba(0,0,0,.3);
+  --headerColor:rgba(0,0,0,.72);--drawerColor:rgba(6,6,8,.94);
+  --borderColor:rgba(255,255,255,.10);--darkerBorderColor:rgba(255,255,255,.06);--lighterBorderColor:rgba(255,255,255,.16);
+  --selectorBackgroundColor:#141416;--selectorBackgroundColorAlpha:rgba(255,255,255,.06);
+  --textColor:#ECEFF4;--dimTextColor:#9AA3B2;--fullContrastColor:#fff;
+  --accentColor:#30D158;--accentHoverColor:#4be06f;--semiTransparentAccentColor:rgba(48,209,88,.14);
+  --btnPlayColor:#fff;--btnPlayBorderColor:#fff;--btnMiniPlayColor:#30D158;--btnMiniPlayBorderColor:#30D158;
+  --btnSubmitColor:#30D158;--btnSubmitBorderColor:#30D158;--btnDeleteColor:#d71921;--btnDeleteBorderColor:#ff453a;
+  --checkboxCheckedBgColor:#30D158;--highlightOutlineColor:#30D158;--hoverBackgroundColor:#ECEFF4;--hoverTabBackgroundColor:rgba(255,255,255,.92);
+  --activeBackgroundColor:rgba(48,209,88,.14);--cardHoverBorderColor:#30D158;--cardResumeProgressColor:#30D158;
+  --dividerColor:rgba(255,255,255,.06);--textareaBackgroundColor:#141416;--tableBodyColor:#0b0b0d;
+  --osdSeekBarPlayedColor:#30D158;--osdSeekBarThumbColor:#fff;
+  --backgroundGradient:#000;--cardBackgroundGradient:linear-gradient(0deg,#0a0a0b,#151518);
+  --backgroundAlphaOverlay:linear-gradient(180deg,rgba(0,0,0,.9) 80%,transparent);
+  --headerColorGradient:linear-gradient(180deg,rgba(0,0,0,.95) 30%,55%,transparent 90%);--headerColorGradientAlt:linear-gradient(180deg,#000,70%,transparent);
+  --largerRadius:20px;--largeRadius:16px;--smallRadius:10px;--smallerRadius:8px;
+  --elegantFinFooterText:"adi@jelly · your server";
+}
+html,body,.backgroundContainer,.skinBody,#reactRoot{background:#000!important}
+body,button,input,select,textarea,.emby-button,.paper-icon-button-light{font-family:Geist,-apple-system,"SF Pro Text",system-ui,sans-serif!important}
+::selection{background:rgba(48,209,88,.35)}
+/* header: glass bar, adi@yt brand */
+.skinHeader{backdrop-filter:blur(20px) saturate(140%);-webkit-backdrop-filter:blur(20px) saturate(140%);border-bottom:1px solid var(--adi-hair)!important}
+.pageTitleWithLogo,.pageTitleWithDefaultLogo{background-image:none!important;width:auto!important}
+.pageTitleWithDefaultLogo::after{content:"adi@jelly";font:600 17px Geist,system-ui;letter-spacing:.02em;color:#fff}
+/* side drawer: the green grid of adi@yt's sidebar */
+.mainDrawer,.MuiDrawer-paper{background-color:rgba(0,0,0,.92)!important;background-image:linear-gradient(rgba(48,209,88,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(48,209,88,.06) 1px,transparent 1px)!important;background-size:22px 22px!important;border-right:1px solid var(--adi-hair)!important}
+.navMenuOption,.MuiListItemButton-root{border-radius:12px!important;color:#9AA3B2!important}
+.navMenuOption:hover,.navMenuOption-selected,.MuiListItemButton-root.Mui-selected{color:#30D158!important;background:rgba(48,209,88,.10)!important}
+.navMenuOption-selected .navMenuOptionIcon{color:#30D158!important}
+/* section titles in mono, like adi@yt's "ls --new-releases" rows */
+.sectionTitle,.sectionTitle-cards,h2.sectionTitle a{font-family:'Geist Mono',ui-monospace,monospace!important;font-weight:500!important;letter-spacing:.02em}
+.sectionTitle-cards::before,h2.sectionTitle::before{content:"› ";color:#30D158}
+/* cards: rounded, soft raise, green hover */
+.cardBox,.cardContent,.cardImageContainer,.cardScalable{border-radius:16px!important}
+.cardBox{transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s}
+@media (hover:hover){.card:hover .cardBox{transform:translateY(-3px)}}
+.card:focus-visible .cardBox,.card.show-focus:focus .cardBox{outline:2px solid #30D158;outline-offset:2px}
+.cardText{font-size:.92em}.cardText-secondary{color:#9AA3B2!important}
+.itemProgressBarForeground,.playedIndicator,.countIndicator{background:#30D158!important;color:#000!important}
+/* buttons: white primary like adi@yt, green for submit */
+.button-submit,.emby-button.button-submit{background:#30D158!important;color:#000!important;border-color:#30D158!important;font-weight:600!important}
+.detailButton.btnPlay,.btnPlay.detailButton{background:#fff!important;color:#000!important;border-color:#fff!important}
+.detailButton,.emby-button.raised{border-radius:999px!important}
+.emby-tab-button-active,.emby-tab-button.emby-tab-button-active{color:#000!important;background:#fff!important}
+/* inputs */
+.emby-input,.emby-select,.emby-textarea{background:#141416!important;border:1px solid rgba(255,255,255,.08)!important;border-radius:12px!important}
+.emby-input:focus,.emby-select:focus{border-color:#30D158!important}
+/* player: green progress, mono time */
+.osdTimeText,.osdPositionText,.osdDurationText,.positionTime,.runtime{font-family:'Geist Mono',ui-monospace,monospace!important}
+.mdl-slider-background-lower,.sliderBubble{background:#30D158!important}
+/* details page */
+.itemName.originalTitle,.itemName{letter-spacing:-.01em}
+.mediaInfoItem{font-family:'Geist Mono',ui-monospace,monospace;font-size:.85em}
+.starRatingContainer .starIcon{color:#ffd60a!important}
+/* login page */
+#loginPage .padded-left.padded-right,.manualLoginForm{max-width:420px;margin:0 auto}
+#loginPage h1{font:800 34px Doto,'Geist Mono',monospace;letter-spacing:.02em}

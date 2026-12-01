@@ -1,0 +1,17 @@
+plugins { id 'com.android.application' }
+def keyFile = new File('/keys/aditv.p12'); def passFile = new File('/keys/ks.pass')
+android {
+    namespace 'in.adi.tv'
+    compileSdk 34
+    defaultConfig { applicationId 'in.adi.tv'; minSdk 22; targetSdk 34; versionCode 20; versionName '2.0'
+        buildConfigField 'String', 'ADI_KEY', '"' + new File(rootDir, 'adi.key').text.trim() + '"' }
+    buildFeatures { buildConfig true }
+    signingConfigs { house { storeFile keyFile; storeType 'pkcs12'; storePassword System.getenv('ADI_SIGNING_PASSWORD') ?: ''; keyAlias 'aditv'; keyPassword System.getenv('ADI_SIGNING_PASSWORD') ?: ''} }
+    buildTypes { release { minifyEnabled false; signingConfig signingConfigs.house } }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
+dependencies {
+    implementation 'androidx.media3:media3-exoplayer:1.4.1'
+    implementation 'androidx.media3:media3-exoplayer-dash:1.4.1'
+    implementation 'androidx.media3:media3-exoplayer-hls:1.4.1'
+}
