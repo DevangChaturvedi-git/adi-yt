@@ -83,6 +83,7 @@ flowchart LR
 | `android/` | adi@yt for Android (Gradle; builds the `share` flavour) |
 | `tv/adi-tv/` | adi@tv native TV app |
 | `tv/hall-home/`, `tv/hall-live/` | TV launcher and live-TV app |
+| `tv/couch-tv-hall/` | The first hall-TV home, built on couch-tv |
 | `tv/tools/` | Live-TV playlist + guide generator, remote helper |
 
 ## Self-hosting
